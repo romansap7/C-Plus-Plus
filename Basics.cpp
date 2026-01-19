@@ -1,8 +1,10 @@
 // First Code of C++
 
-#include <iostream>  // input/Output
-#include <string>    // String Value Stored or function to call String
-using namespace std;    // Adding standard namespace for ignoring std::cout or std include option for better readability
+#include <iostream>  // input/Output.
+#include <string>    // String Value Stored or function to call String.
+#include <cmath>     // functions that allows you to perform mathematical tasks on numbers.
+using namespace std; // Adding standard namespace for ignoring std::cout or std include option for better readability.
+
 
 // int main(){                // Function
 // cout << "Hello Nepal";      // Output Generate using cout.
@@ -11,92 +13,158 @@ using namespace std;    // Adding standard namespace for ignoring std::cout or s
 // Variables in C++
 // To define varibles we have to set name for variables and give value to the choose variable.
 
-    int main(){
+int main()
+{
 
-        // VARIABLES
+    // VARIABLES
 
-        //  int a = 7;
-        // cout << "The value of a is " << a;
-        // return 0;
+    //  int a = 7;
+    // cout << "The value of a is " << a;
+    // return 0;
+
+    // Multiple Variables Assign
+    // int a, b;                       // unasigned Variable
+    // float c, d;
+
+    // bool areYouLearning = 1;
+    // short e = 1;
+
+    // a = b = c = 3;
+    // d = 3.21;
+    // cout << "Variable are in Multiple form these are the example of int Datatypes " << a + b << endl;
+    // cout << "Float are also type of integer variable but it alway have decimal values " << c + d << endl;
+    // cout << "Did you Learn C++ " << areYouLearning;
+
+    // User input
+    // int number;
+    // cout << "Enter a Number: ";
+    // cin >> number;
+
+    // cout << "Your Choosen Number is " << number << endl;
+
+    // String in C++
+
+    // string name;
+    // cout << "Enter Your Name: ";
+    // cin >> name;
+
+    // cout << "Your name is " << name << endl;
+
+    // Concatenation
+    // The process of adding two or more strings and created new string is called Concatenation.
+
+    // string FristName = "Sapkota";
+    // string SecondName = "Romash";
+    // string FullName = SecondName +" "+FristName;
+    // cout << "Your Full Name is " << FullName << endl;
+    // string FullName = FristName.append(SecondName);          // Append Function
+    // cout << FullName;
+
+    // Numbers and Strings
+    // In C++ (+) sign is used for addition and concatination.
+    // Numbers are added and string are concatinated.
+
+    // int a = 5;
+    // int b = 6;
+
+    // string A = "10";
+    // string B = "20";
+
+    // cout << "The output of normal addition is " << a+b << endl;
+    // cout << "The output of using + in C++ is " << A+B;
+
+    // string Name = "name";
+    // cout << "The length of txt in string is: " << txt.length();
+    // cout << txt[7];
+
+    // Change in String Characters
+
+    // Name[3] = 'i';   //To change the value of a specific character in a string, refer to the index number, and use single quotes:
+    // cout << Name;
+
+    // The at() functions
+    // The <string> library also has an at() function that can be used to access characters in a string:
+    // string device = "Samsung";
+    // cout << device;                 // normal output
+
+    // cout << device.at(3);           // ans - s
+    // cout << device.at(6);           // ans - g
+
+    // string aWord = "abcdefghijklmnopqrstuvwxyz";
+    // cout << aWord.length() << endl;                 // Calculate Length. length()
+
+    // cout << aWord.size() << endl;                   // Calculate Size.    size()
+
+    // string FrontName = "Romash";
+    // string LastName = "Sapkota";
+    // int age = 20;
+
+    // cout << "My Frist name is \'" << FrontName << "\' and my Second name is \"" << LastName << "\"" << endl
+    //      << "I'm 20 yrs old\\.";            // Special Characters in C++ is normally used by backslash and special characters are \', \", and \\.
+
+    // Othe special Characters are:
+
+    // string animal = "Cow";
+    // string fruit = "Orange";
+
+    // cout << animal << " is the national animal of Nepal\n" << fruit << " is one of my best fruit.\t" << "These are the example of new line by \n and \t for tab.";
+
+    // User Input String
+
+    // string name;
+    // cout << "Enter your name: ";
+    // // cin >> name;                        // cout can only have one word space.
+    // getline (cin, name);                   // But using getline would have more storage for storing words or string.
+
+    // cout << name;
+
+    // Maths in C++
+
+    // int a, b;
+    // a = 5, b = 7;
+
+    // cout << max(a, b) << endl;                 // By using max we can find biggest or maximum numbers.
+    // cout << min(a,b);                          // By using min we can find smallest or minimum numbers.
+
+    // cout << sqrt(64) << endl;                           // sqrt is used to calculate Square Root.
+    // cout << round(2.6) << endl;                         // Calcualte Round figure of number.
+    // cout << log(2) << endl;                             // Returns the natural logarithm of number.
 
 
-        // Multiple Variables Assign
-        // int a, b;                       // unasigned Variable
-        // float c, d;
 
-        // bool areYouLearning = 1;
-        // short e = 1;
+    // Booleans
+    // bool isCodingFun = 1;
+    // cout << isCodingFun << endl;        // if the syntax is not mentioned this will prints 1 or 0 as answer.
+    // cout << boolalpha;          // if we mention boolapha it reply the answer as True or False.
+    // cout << isCodingFun;
 
-        // a = b = c = 3;
-        // d = 3.21;
-        // cout << "Variable are in Multiple form these are the example of int Datatypes " << a + b << endl;
-        // cout << "Float are also type of integer variable but it alway have decimal values " << c + d << endl;
-        // cout << "Did you Learn C++ " << areYouLearning;
+
+
+    // Other methods of using boolean.
+    // int a = 7;
+    // int b = 9;
+
+    // cout << boolalpha<< endl;           // BOOLALPHA IS USED TO PRINT 0 or 1 TO CONVERT IT INTO TRUE OR FALSE.
+    // cout << (a < b) << endl;
+    // cout << (a == b) << endl;
+    // cout << !(a > b) << endl;
+
+
+    // Real Life Example of Booleans.
+
+    // int ageOne = 17;
+    // int ageTwo = 34;
+    // int VotingAge = 18;
+
+    // cout << (ageOne == VotingAge);          // isn't capable or voting age restricted.
+    // cout << (ageTwo > VotingAge);           // is capable of voting.
+
+
+
+
+
     
-    
-        // User input
-        // int number;
-        // cout << "Enter a Number: ";
-        // cin >> number;
-
-        // cout << "Your Choosen Number is " << number << endl;
-    
-        
-        // String in C++
-
-        // string name;
-        // cout << "Enter Your Name: ";
-        // cin >> name;
-
-        // cout << "Your name is " << name << endl;
 
 
-
-        // Concatenation
-        // The process of adding two or more strings and created new string is called Concatenation.
-
-        // string FristName = "Sapkota";
-        // string SecondName = "Romash";
-        // string FullName = SecondName +" "+FristName;
-        // cout << "Your Full Name is " << FullName << endl;
-        // string FullName = FristName.append(SecondName);          // Append Function
-        // cout << FullName;
-
-
-        // Numbers and Strings
-        // In C++ (+) sign is used for addition and concatination.
-        // Numbers are added and string are concatinated.
-
-        // int a = 5;
-        // int b = 6;
-
-        // string A = "10";
-        // string B = "20";
-
-        // cout << "The output of normal addition is " << a+b << endl;
-        // cout << "The output of using + in C++ is " << A+B;
-
-
-        string Name = "name";
-        // cout << "The length of txt in string is: " << txt.length();
-        // cout << txt[7]; 
-
-
-        // Change in String Characters
-
-            // Name[3] = 'i';   //To change the value of a specific character in a string, refer to the index number, and use single quotes: 
-            // cout << Name;
-
-
-            
-    
-    
-        return 0;
-    }
-
-
-
-// }
-
-
-
+    return 0;
+}
