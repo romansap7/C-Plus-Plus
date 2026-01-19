@@ -160,10 +160,97 @@ int main()
     // cout << (ageTwo > VotingAge);           // is capable of voting.
 
 
+    // Speical Characters
+    
+    // cout << "\'C Plus\' \t";                // single quotes and Double quotes can be used as backslash with the characters e.g (\', \", \t)              
+    // cout << "The sun is \"Shining\".";
+
+
+    // If-Else Conditions
+
+    // int age;
+    // cout << "Enter Your Age: ";
+    // cin >> age;
+
+    // if (age > 18)                                   // Conditions
+    // {                                                           
+    //     cout << "You are capable of voting.";       // Code
+    // } else {
+    //     cout << "You are not capable of Voting.";
+    // }
+
+
+    // IF-ELSEIF-ELSE
+    // In the elseif condition we can set multiple conditions at once and multiple times.
+
+    // if (age >= 21)
+    // {
+    //     cout << "You can now vote and drive." <<endl;
+    // } else if (age >= 18)
+    // {
+    //     cout << "You can vote but you cannot drive";
+    // } else {
+    //     cout << "You are minor. You cannot vote and drive.";
+    // }
+
+
+    // Short Hand if-else(Writing Method)
+
+    //Example 1:
+
+    // int time = 20;
+    // string result = (time < 18)? "Good Afternoon" : "Good Evening";
+    // cout << result;
+
+
+    // Example 2:
+    // int age;
+    // cout << "Enter your age: ";
+    // cin >> age;
+
+    // string vote = (age >= 18)? "You can vote." : "You cannot vote.";
+    // cout << vote;
+
+
+    // Nested Ternary:
+    // int age = 21;
+
+    // string marriage = (age >= 20) ? "You can Marriage." : (age >= 18) ? "You can Drive." : "You are a minor.";
+    // cout << marriage;
+
+
+    // Nested If-Else
+
+    int a = 40;
+    int b = 80;
+    int c = 30;
+
+    if (a > b) {
+        if (a > c) {
+            cout << "A is Big Number.";
+        } else {
+            cout << "C is Big Number.";
+        }
+    } else {
+        if (b > c) {
+            cout << "B is Big Number.";
+        } else {
+            cout << "C is Big Number.";
+        }
+    }
+    
+
 
 
 
     
+    
+
+
+
+
+
+
 
 
     return 0;
