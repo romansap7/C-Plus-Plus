@@ -1,10 +1,9 @@
 // First Code of C++
 
 #include <iostream>  // input/Output.
-#include <string>    // String Value Stored or function to call String.
-#include <cmath>     // functions that allows you to perform mathematical tasks on numbers.
+// #include <string>    // String Value Stored or function to call String.
+// #include <cmath>     // functions that allows you to perform mathematical tasks on numbers.
 using namespace std; // Adding standard namespace for ignoring std::cout or std include option for better readability.
-
 
 // int main(){                // Function
 // cout << "Hello Nepal";      // Output Generate using cout.
@@ -130,15 +129,11 @@ int main()
     // cout << round(2.6) << endl;                         // Calcualte Round figure of number.
     // cout << log(2) << endl;                             // Returns the natural logarithm of number.
 
-
-
     // Booleans
     // bool isCodingFun = 1;
     // cout << isCodingFun << endl;        // if the syntax is not mentioned this will prints 1 or 0 as answer.
     // cout << boolalpha;          // if we mention boolapha it reply the answer as True or False.
     // cout << isCodingFun;
-
-
 
     // Other methods of using boolean.
     // int a = 7;
@@ -149,7 +144,6 @@ int main()
     // cout << (a == b) << endl;
     // cout << !(a > b) << endl;
 
-
     // Real Life Example of Booleans.
 
     // int ageOne = 17;
@@ -159,12 +153,10 @@ int main()
     // cout << (ageOne == VotingAge);          // isn't capable or voting age restricted.
     // cout << (ageTwo > VotingAge);           // is capable of voting.
 
-
     // Speical Characters
-    
-    // cout << "\'C Plus\' \t";                // single quotes and Double quotes can be used as backslash with the characters e.g (\', \", \t)              
-    // cout << "The sun is \"Shining\".";
 
+    // cout << "\'C Plus\' \t";                // single quotes and Double quotes can be used as backslash with the characters e.g (\', \", \t)
+    // cout << "The sun is \"Shining\".";
 
     // If-Else Conditions
 
@@ -173,12 +165,11 @@ int main()
     // cin >> age;
 
     // if (age > 18)                                   // Conditions
-    // {                                                           
+    // {
     //     cout << "You are capable of voting.";       // Code
     // } else {
     //     cout << "You are not capable of Voting.";
     // }
-
 
     // IF-ELSEIF-ELSE
     // In the elseif condition we can set multiple conditions at once and multiple times.
@@ -193,15 +184,13 @@ int main()
     //     cout << "You are minor. You cannot vote and drive.";
     // }
 
-
     // Short Hand if-else(Writing Method)
 
-    //Example 1:
+    // Example 1:
 
     // int time = 20;
     // string result = (time < 18)? "Good Afternoon" : "Good Evening";
     // cout << result;
-
 
     // Example 2:
     // int age;
@@ -211,46 +200,166 @@ int main()
     // string vote = (age >= 18)? "You can vote." : "You cannot vote.";
     // cout << vote;
 
-
     // Nested Ternary:
     // int age = 21;
 
     // string marriage = (age >= 20) ? "You can Marriage." : (age >= 18) ? "You can Drive." : "You are a minor.";
     // cout << marriage;
 
-
     // Nested If-Else
 
-    int a = 40;
-    int b = 80;
-    int c = 30;
+    // int a = 40;
+    // int b = 80;
+    // int c = 30;
 
-    if (a > b) {
-        if (a > c) {
-            cout << "A is Big Number.";
-        } else {
-            cout << "C is Big Number.";
-        }
-    } else {
-        if (b > c) {
-            cout << "B is Big Number.";
-        } else {
-            cout << "C is Big Number.";
-        }
+    // if (a > b) {
+    //     if (a > c) {
+    //         cout << "A is Big Number.";
+    //     } else {
+    //         cout << "C is Big Number.";
+    //     }
+    // } else {
+    //     if (b > c) {
+    //         cout << "B is Big Number.";
+    //     } else {
+    //         cout << "C is Big Number.";
+    //     }
+    // }
+
+    // Logical Operators
+
+    // bool isLoggedIn = true;
+    // bool isAdmin = false;
+    // int securityLevel = 3;
+
+    // if (isLoggedIn && (isAdmin || securityLevel <= 2))
+    // {
+    //     cout << "Access Granted";
+    // }
+    // else
+    // {
+    //     cout << "Access Denied";
+    // }
+
+    // bool isLoggedIn = true;
+    // bool isAdmin = true;
+    // int securityLevel = 4; // 1 = highest
+
+    // if (isLoggedIn && (isAdmin || securityLevel <= 2))
+    // {
+    //     cout << "Access granted.";
+    // }
+    // else
+    // {
+    //     cout << "Access denied.";
+    // }
+
+
+    // Switch in C++
+    // int day;
+    // cout << "Enter a Value to see a Week Day: ";
+    // cin >> day;
+
+    // switch(day) {
+    //     case 1:
+    //     cout << "Sunday";
+    //     break;
+
+    //     case 2:
+    //     cout << "Monday";
+    //     break;
+
+    //     case 3:
+    //     cout << "Tuesday";
+    //     break;
+
+    //     case 4:
+    //     cout << "Wednesday";
+    //     break;
+
+    //     case 5:
+    //     cout << "Thrusday";
+    //     break;
+
+    //     case 6:
+    //     cout << "Friday";
+    //     break;
+
+    //     case 7:
+    //     cout << "Saturday";
+    //     break;
+
+    //     default:
+    //     cout << "Invalid Day Number.";
+    // }
+
+
+
+    // int month;
+    // cout << "Enter a month number: ";
+    // cin >> month;
+
+    // switch(month) {
+    //     case 1:
+    //     cout << "January";
+    //     break;
+
+    //     case 2:
+    //     cout << "Feburary";
+    //     break;
+
+    //     case 3:
+    //     cout << "March";
+    //     break;
+
+    //     case 4:
+    //     cout << "April";
+    //     break;
+
+    //     case 5:
+    //     cout << "May";
+    //     break;
+
+    //     case 6:
+    //     cout << "June";
+    //     break;
+
+    //     case 7:
+    //     cout << "July";
+    //     break;
+
+    //     case 8:
+    //     cout << "August";
+    //     break;
+
+    //     case 9:
+    //     cout << "September";
+    //     break;
+
+    //     case 10:
+    //     cout << "October";
+    //     break;
+
+    //     case 11:
+    //     cout << "November";
+    //     break;
+
+    //     case 12:
+    //     cout << "December";
+    //     break;
+
+    //     default:
+    //     cout << "Invalid Month Number.";
+    // }
+
+
+    // While LOOPS in C++
+    int n = 5;
+    int i = 1;
+    while(i <= 5) {
+        cout << "*\n";
+        i++;
     }
-    
-
-
-
-
-    
-    
-
-
-
-
-
-
 
 
     return 0;
