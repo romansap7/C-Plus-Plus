@@ -1,7 +1,7 @@
 // First Code of C++
 
-#include <iostream>  // input/Output.
-// #include <string>    // String Value Stored or function to call String.
+#include <iostream> // input/Output.
+#include <string>    // String Value Stored or function to call String.
 // #include <cmath>     // functions that allows you to perform mathematical tasks on numbers.
 using namespace std; // Adding standard namespace for ignoring std::cout or std include option for better readability.
 
@@ -254,7 +254,6 @@ int main()
     //     cout << "Access denied.";
     // }
 
-
     // Switch in C++
     // int day;
     // cout << "Enter a Value to see a Week Day: ";
@@ -292,8 +291,6 @@ int main()
     //     default:
     //     cout << "Invalid Day Number.";
     // }
-
-
 
     // int month;
     // cout << "Enter a month number: ";
@@ -352,14 +349,159 @@ int main()
     //     cout << "Invalid Month Number.";
     // }
 
-
     // While LOOPS in C++
-    int n = 5;
-    int i = 1;
-    while(i <= 5) {
-        cout << "*\n";
-        i++;
+    // int n = 5;
+    // int i = 1;
+    // while(i <= 5) {
+    //     cout << "*\n";
+    //     i++;
+    // }
+
+    // int num = 7;
+    // int i = 1;
+
+    // while (i <= 7){
+    //     cout << "*";
+    //     i++;
+    // }
+
+    // Countdown from 10 to 1;
+
+    // int countdown = 10;
+
+    // while (countdown > 0) {
+    //     cout << countdown << endl;
+    //     countdown --;
+    // }
+
+    // Countdown from 1 to 10.
+    //     int countdown = 1;
+
+    // while (countdown <= 10) {
+    //     cout << countdown << endl;
+    //     countdown ++;
+    // }
+
+    // Do-While Loop
+
+    // int count = 10;
+
+    // do{
+    //     cout << count <<endl;
+    //     count --;
+    // } while (count >= 1);
+
+    // Example 2.
+
+    // int num;
+    // cout << "Enter a Number: ";
+    // cin >> num;
+
+    // do{
+    //     cout << "*" << endl;
+    //     num ++;
+    // } while (num <= 5);
+
+    // Even Numbers print with while loop
+    // int num = 0;
+
+    // while (num <= 10) {
+    //     cout << num << endl;
+    //     num += 2;
+    // }
+
+    // Reverse Numbers.
+    // int number = 97532;
+    // int revNum = 0;
+
+    // while (number) {
+    //     revNum = revNum * 10 + number % 10;
+    //     number /= 10;
+    // }
+
+    // cout << "Reverse Number of 97532 is: " << revNum;
+
+    // Write a Program that prints numbers from 1 to 5 using a while loop.
+    // Example 1:
+
+    // int num = 1;
+    // while(num <= 5){
+    //     cout << num <<endl;
+    //     num ++;
+    // }
+
+    // Write a program that asks the user to enter numbers. Keep adding them until the user enters 0, then print the total sum.
+    // Example 2:
+
+    // Write a program that prints all even numbers from 2 to 20 using a while loop.
+    // Example 3:
+    //  int num = 2;
+    //  while (num <= 20) {
+    //      cout << num << " ";
+    //      num += 2;
+    //  }
+
+
+    // Write a program that asks the user to enter numbers. Keep adding them until the user enters 0, then print the total sum.
+    // int userNum;
+    // int sum = 0;
+
+    // cout << "Enter a number(zero to stop):  ";
+    // cin >> userNum;
+
+    // while(userNum != 0) {
+    //     sum = sum + userNum;
+    //     cout << "Enter a number(zero to stop): ";
+    //     cin >> userNum;
+    // }
+
+    // cout << "The total number of your input is: " << sum;
+
+
+    // Write a program that asks the user to enter a number. If the number is negative, print "Invalid input, try again" and ask again. Stop only when the user enters a positive number.
+    // Method 1:
+    
+    // int userNumber;
+    // cout << "Enter a number: ";
+    // cin >> userNumber;
+    
+    // if(userNumber < 0 || userNumber != 0){
+    //     while(userNumber < 0) {
+    //         cout << "Invalid input, try : ";
+    //         cin >> userNumber;
+    //     }
+    // }
+    // cout << "Congraluation, on stopping the machine: " << userNumber;
+
+
+
+    // Method 2:
+    // int usrNum;
+    // cout << "Enter a Value: ";
+    // cin >> usrNum;
+
+    // while (usrNum < 0){
+    //     cout << "enter positive number to stop machine: ";
+    //     cin >> usrNum;
+    // }
+
+
+    // Write a program that asks the user to enter a word. Use a while loop to print the word in reverse order (last letter first).
+    // Method 1:
+
+    string userWord;
+    cout << "Take a Word: ";
+    cin >> userWord;
+
+    int i = userWord.length() - 1;  // start from last character
+
+    cout << "Reverse Word of " << userWord << " is: ";
+    while (i >= 0) {
+        cout << userWord[i];  // print character at position i
+        i--;                  // move backwards
     }
+
+
 
 
     return 0;
