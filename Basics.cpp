@@ -489,17 +489,17 @@ int main()
     // Write a program that asks the user to enter a word. Use a while loop to print the word in reverse order (last letter first).
     // Method 1:
 
-    string userWord;
-    cout << "Take a Word: ";
-    cin >> userWord;
+    // string userWord;
+    // cout << "Take a Word: ";
+    // cin >> userWord;
 
-    int i = userWord.length() - 1;  // start from last character
+    // int i = userWord.length() - 1;  // start from last character
 
-    cout << "Reverse Word of " << userWord << " is: ";
-    while (i >= 0) {
-        cout << userWord[i];  // print character at position i
-        i--;                  // move backwards
-    }
+    // cout << "Reverse Word of " << userWord << " is: ";
+    // while (i >= 0) {
+    //     cout << userWord[i];  // print character at position i
+    //     i--;                  // move backwards
+    // }
 
 
 

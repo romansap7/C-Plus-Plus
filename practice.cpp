@@ -1,0 +1,206 @@
+// C++ Switch Statements
+
+    // Syntax
+
+    // switch (expression) {
+    //     case x:
+    //     // code block
+    //     break;
+
+    //     case y:
+    //     //code block;
+    //     break;
+
+    //      default:
+    //      //code block;
+    // }
+
+
+
+    // Question 1 : Simple Calculator: Create a calculator (+, -, *, /, %) using switch for operations.
+
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     int num1, num2, result;
+//     char op;
+    
+//     // Number 1
+//     cout << "Enter frist number: ";
+//     cin >> num1;
+    
+//     // Number 2
+//     cout << "Enter Second number: ";
+//     cin >> num2;
+    
+//     // operation
+//     cout << "Choose option for calculation ('+', '-', '*', '/', '%') : ";
+//     cin >> op;
+    
+//     switch(op) {
+//         case '+':
+//         cout << "The Sum of " << num1 << " and " << num2 << " is: " <<(float) num1 + num2;
+//         break;
+        
+//         case '-':
+//         cout << "The Subtraction of " << num1 << " and " << num2 << " is: " <<(float) num1 - num2;
+//         break;
+        
+//         case '*':
+//         cout << "The Multiplication of " << num1 << " and " << num2 << " is: " <<(float) num1 * num2;
+//         break;
+        
+//         case '/':
+//         cout << "The Division of " << num1 << " and " << num2 << " is: " <<(float) num1 / num2;
+//         break;
+        
+//         case '%':
+//         cout << "The Modulos of " << num1 << " and " << num2 << " is: " << num1 % num2;
+//         break;
+        
+//         default:
+//         cout << "Invalid operations.";
+//     }
+
+//     return 0;
+// }
+
+
+    // Question 2: Day of Week: Input number 1-7, output day name. Add error handling for invalid input.
+
+// # include <iostream>
+// using namespace std;
+
+// int main () {
+//         int day;
+//     cout << "Enter a Value to see a Week Day: ";
+//     cin >> day;
+
+//     switch(day) {
+//         case 1:
+//         cout << "Sunday";
+//         break;
+
+//         case 2:
+//         cout << "Monday";
+//         break;
+
+//         case 3:
+//         cout << "Tuesday";
+//         break;
+
+//         case 4:
+//         cout << "Wednesday";
+//         break;
+
+//         case 5:
+//         cout << "Thursday";
+//         break;
+
+//         case 6:
+//         cout << "Friday";
+//         break;
+
+//         case 7:
+//         cout << "Saturday";
+//         break;
+
+//         default:
+//         cout << "Invalid Day Number.";
+//     }
+
+//     return 0;
+// }
+
+
+//  Grade to GPA: Convert letter grade (A-F with +/-) to GPA value using switch.
+
+// #include <iostream>
+// using namespace std;
+
+// int main () {
+//     char option;
+//     cout << "Choose characters from ('A', 'B', 'C', 'D', 'F'): ";
+//     cin >> option;
+
+//     switch (option) {
+//         case 'A':
+//         cout << "You have got Excellent grade.";
+//         break;
+
+//         case 'B':
+//         cout << "You have got great grade.";
+//         break;
+
+//         case 'C':
+//         cout << "You have got Good grade.";
+//         break;
+
+//         case 'D':
+//         cout << "You have got Decent grade. \n Need improvement.";
+//         break;
+
+//         case 'F':
+//         cout << "You need improvement in grade.\n Best of Luck.";
+//         break;
+
+//         default:
+//         cout << "Invalid Command.";
+//     }
+// }
+
+
+
+// Menu System: Create a text-based game menu with switch: Start, Load, Options, Exit.
+// #include <iostream>
+// using namespace std;
+
+// int main () {
+    
+//     cout << "--------- Open to New World --------" << endl <<endl <<endl<< endl;
+//     int menu;
+//     cout << "1) Start \n";
+//     cout << "2) Load \n";
+//     cout << "3) Option \n";
+//     cout << "4) Exit \n";
+//     cout << "Choose an option to play the game:";
+//     cin >> menu;
+    
+    
+//     switch (menu) {
+//         case 1: cout << "Start"; break;
+//         case 2: cout << "Loading"; break;
+//         case 3: cout << "Option"; break;
+//         case 4: cout << "Exit"; break;
+        
+//         default:  cout << "Not Found";
+//     }
+    
+    
+//     return 0;
+// }
+
+
+// If-else Condition
+
+// Leap Year Checker: Determine if year is leap year (divisible by 4, not by 100 unless by 400).
+
+#include <iostream>
+using namespace std;
+
+// int main () {
+    
+//     int year;
+//     cout << "Enter a year to check leap or not: ";
+//     cin >> year;
+    
+//    if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
+//         cout << "Entered year is a leap year.";
+//     } else {
+//         cout << "Entered year is not a leap year.";
+//     }
+
+    
+//     return 0;
+// }
