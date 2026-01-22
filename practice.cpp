@@ -186,8 +186,8 @@
 
 // Leap Year Checker: Determine if year is leap year (divisible by 4, not by 100 unless by 400).
 
-#include <iostream>
-using namespace std;
+// #include <iostream>
+// using namespace std;
 
 // int main () {
     
@@ -204,3 +204,36 @@ using namespace std;
     
 //     return 0;
 // }
+
+
+// Triangle Type: Given 3 sides, determine if triangle is equilateral, isosceles, scalene, or invalid.
+
+// # include <iostream>
+// # include <string>
+// using namespace std;
+
+// int main () {
+    
+//     // Title 
+//     cout << "----------Quiz Time------- \n \n \n \n" ;
+//     cout << "Find out Ture Answer.\n";
+
+//     string  ans = "which Triangle have all three sides equal in length";
+
+
+//     if ()
+
+//     cout << "equilateral triangle";     // all the three sides equal in length.
+//     cin >> ET;
+
+//     cout << "Isosceles Triangle";       //Has two equal sides and two equal angles. The third side is different.
+//     cin >> IS;
+
+//     cout << "Scalene Triangle";         // This triangle has no three sides equal
+//     cin >> S;
+
+//     // 
+
+
+//     return 0;
+}
