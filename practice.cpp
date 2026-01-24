@@ -206,6 +206,67 @@
 // }
 
 
+// A  program that:
+// Takes three numbers
+// Prints the smallest one
+
+
+
+#include <iostream>
+using namespace std;
+
+int main () {
+
+    int a, b, c;
+    cout << "Enter frist number: ";
+    cin >> a;
+
+    cout << "Enter frist number: ";
+    cin >> b;
+
+    cout << "Enter frist number: ";
+    cin >> c;
+
+    if ((a > b) && (a > c)){
+        cout << "A is greater than B and C.";
+    } else if ((b > c) && (b > a)) {
+        cout << "B is greater than A and C.";
+    } else {
+        cout << "C is greater than A and B.";  
+    }
+
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // Triangle Type: Given 3 sides, determine if triangle is equilateral, isosceles, scalene, or invalid.
 
 // # include <iostream>
@@ -213,27 +274,35 @@
 // using namespace std;
 
 // int main () {
+
+//     string user;
     
 //     // Title 
 //     cout << "----------Quiz Time------- \n \n \n \n" ;
 //     cout << "Find out Ture Answer.\n";
+    
+    
+//     cout << "which Triangle have all three sides equal in length: ";
+//     getline(cin, user);
 
-//     string  ans = "which Triangle have all three sides equal in length";
+
+//     if(user == ET) {
+//         cout << ""
+//     }
 
 
-//     if ()
 
-//     cout << "equilateral triangle";     // all the three sides equal in length.
-//     cin >> ET;
+    // if ()
 
-//     cout << "Isosceles Triangle";       //Has two equal sides and two equal angles. The third side is different.
-//     cin >> IS;
+    // cout << "equilateral triangle";     // all the three sides equal in length.
+    // cin >> ET;
 
-//     cout << "Scalene Triangle";         // This triangle has no three sides equal
-//     cin >> S;
+    // cout << "Isosceles Triangle";       //Has two equal sides and two equal angles. The third side is different.
+    // cin >> IS;
 
-//     // 
+    // cout << "Scalene Triangle";         // This triangle has no three sides equal
+    // cin >> S;
 
 
 //     return 0;
-}
+// }
