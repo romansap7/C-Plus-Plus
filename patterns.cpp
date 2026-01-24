@@ -30,7 +30,14 @@ int main ( ) {
     }
 
 
-    
+    // Patterns 03
+
+    for (int i = 5; i >= 1; i--) {       // column
+       for (int j = 1; j <= i; j++) {
+           cout << " * " ;
+       }
+           cout << endl;
+       }
 
 
     
