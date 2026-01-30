@@ -221,10 +221,10 @@ int main () {
     cout << "Enter frist number: ";
     cin >> a;
 
-    cout << "Enter frist number: ";
+    cout << "Enter Second number: ";
     cin >> b;
 
-    cout << "Enter frist number: ";
+    cout << "Enter Third number: ";
     cin >> c;
 
     if ((a > b) && (a > c)){
@@ -306,3 +306,6 @@ int main () {
 
 //     return 0;
 // }
+
+
+
