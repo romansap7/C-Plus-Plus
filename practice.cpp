@@ -212,32 +212,32 @@
 
 
 
-#include <iostream>
-using namespace std;
+// #include <iostream>
+// using namespace std;
 
-int main () {
+// int main () {
 
-    int a, b, c;
-    cout << "Enter frist number: ";
-    cin >> a;
+//     int a, b, c;
+//     cout << "Enter frist number: ";
+//     cin >> a;
 
-    cout << "Enter Second number: ";
-    cin >> b;
+//     cout << "Enter Second number: ";
+//     cin >> b;
 
-    cout << "Enter Third number: ";
-    cin >> c;
+//     cout << "Enter Third number: ";
+//     cin >> c;
 
-    if ((a > b) && (a > c)){
-        cout << "A is greater than B and C.";
-    } else if ((b > c) && (b > a)) {
-        cout << "B is greater than A and C.";
-    } else {
-        cout << "C is greater than A and B.";  
-    }
+//     if ((a > b) && (a > c)){
+//         cout << "A is greater than B and C.";
+//     } else if ((b > c) && (b > a)) {
+//         cout << "B is greater than A and C.";
+//     } else {
+//         cout << "C is greater than A and B.";  
+//     }
 
 
-    return 0;
-}
+//     return 0;
+// }
 
 
 
@@ -308,4 +308,45 @@ int main () {
 // }
 
 
+
+#include <iostream>
+using namespace std;
+
+float addition (float a, float b);
+float subtract (float a, float b);
+float multiple (float a, float b);
+float divide (float a, float b);
+
+int main () {
+    char choice;
+
+    do {
+        int num1, num2;
+        char op;
+
+        cout << "Enter first number: ";
+        cin >> num1;
+
+        cout << "Enter second number: ";
+        cin >> num2;
+
+        cout << "Choose operation to calculate ('+', '-', '*', '/'): ";
+        cin >> op;
+
+        switch () {
+            case '+':
+            cout << "num1 + num2 = " << sum(float a, float b);
+
+            default:
+            cout << "Invalid Operation."
+        }
+    }
+
+
+    
+}
+
+float sum (a, b) {
+    return num1 + num2;
+}
 
